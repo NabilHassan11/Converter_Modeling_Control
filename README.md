@@ -34,7 +34,3 @@ Open MATLAB, navigate to the repository directory, and run the desired script or
 ## Contributing
 
 Contributions are welcome. Fork the repository, create a feature branch, commit your changes, and open a pull request.
-
-## License
-
-No license has been specified for this repository.
